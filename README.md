@@ -4,7 +4,7 @@ Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary a
 
 ## Inputs and status
 
-- [abc_Beale](https://github.com/PrototypeVersions/abc_Beale/blob/9f1d5d626ea9ec3c7d740f2b5f210c108ffc98bc/README.md) (README blob SHA 9f1d5d626ea9ec3c7d740f2b5f210c108ffc98bc; use the default-branch link below): finite searches, prime support exclusions and exact local counts.
+- [abc_Beale](https://github.com/PrototypeVersions/abc_Beale/blob/main/README.md) (README blob SHA 9f1d5d626ea9ec3c7d740f2b5f210c108ffc98bc): finite searches, prime support exclusions and exact local counts.
 - [abcBeale](https://github.com/PrototypeVersions/abcBeale/blob/main/README.md): Lean finiteness and finite-exception invariance.
 - [abc__Beale](https://github.com/PrototypeVersions/abc__Beale/blob/main/README.md): signature reductions, 16384 bound, two-cube descent and attempted prime-index amplification.
 - Three supplied PDFs: Prime-pairing arches and the limits of reductio arguments for Goldbach's conjecture; Goldbach's problem for cubic polynomials over finite fields; Goldbach's problem for cubic and quartic polynomials over finite fields. The first emphasizes the need for genuinely global arithmetic, not merely exhaustible moves; the latter two use explicit character counts. Their finite-field existence theorems do not transfer directly to primitive integer nonexistence. The previous project proves precise local counts for Beal with pairwise coprime exponents.
