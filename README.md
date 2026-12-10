@@ -1,0 +1,65 @@
+# Ordinary abc and Beal: independent continuation
+
+Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
+
+## Inputs and status
+
+- [abc_Beale](https://github.com/PrototypeVersions/abc_Beale/blob/9f1d5d626ea9ec3c7d740f2b5f210c108ffc98bc/README.md) (README blob SHA 9f1d5d626ea9ec3c7d740f2b5f210c108ffc98bc; use the default-branch link below): finite searches, prime support exclusions and exact local counts.
+- [abcBeale](https://github.com/PrototypeVersions/abcBeale/blob/main/README.md): Lean finiteness and finite-exception invariance.
+- [abc__Beale](https://github.com/PrototypeVersions/abc__Beale/blob/main/README.md): signature reductions, 16384 bound, two-cube descent and attempted prime-index amplification.
+- Three supplied PDFs: Prime-pairing arches and the limits of reductio arguments for Goldbach's conjecture; Goldbach's problem for cubic polynomials over finite fields; Goldbach's problem for cubic and quartic polynomials over finite fields. The first emphasizes the need for genuinely global arithmetic, not merely exhaustible moves; the latter two use explicit character counts. Their finite-field existence theorems do not transfer directly to primitive integer nonexistence. The previous project proves precise local counts for Beal with pairwise coprime exponents.
+- Recent conditional preprints: [Younso](https://hexagonmath.org/2612.00605v2), [Yao](https://hexagonmath.org/2612.00786v1), [Różański](https://hexagonmath.org/2612.00637v2), and [piecewise bound](https://hexagonmath.org/2612.00808v4). They assume explicit inequalities beyond ordinary abc; their lengthy computations and recent signature claims are not certified in this continuation.
+
+## 1. Finiteness is not nonexistence
+
+For a primitive Beal solution put H=C^z and R=rad(ABC). Any common prime of two bases divides the third, so the powered terms are pairwise coprime. All bases exceed 1 by Mihailescu's theorem (two units give 2, and consecutive nonunit powers with both exponents at least 3 are impossible). Reduce every exponent to an odd prime divisor or 4, preserving powered values, and sort them as i<=j<=k.
+
+Using the signed classifications listed in abc__Beale, every remaining signature satisfies s=1/i+1/j+1/k<=71/105. These exclusions are assumed as established literature inputs here, not independently proved. In particular we retain (3,5,7) even though a recent preprint claims its exclusion. The cases removed are i=j=k, (3,3,k) with k<=10^9, (3,4,4), (3,4,5), (3,4,7), (3,5,5), (4,4,5).
+
+Since R<=ABC<H^s, ordinary abc at epsilon=1/4 gives H<K_(1/4)^(84/13). This implies finitely many primitive solutions, including exponents, but the unspecified constant prevents a bounded search.
+
+Finite-exception invariance of abc is NOT a logical nonimplication theorem. The arithmetic of a hypothetical single exception could force infinitely many further exceptions; if so, abc would suffice. It is a mistake to conclude impossibility from invariance alone.
+
+## 2. Weighted radical bound (proved)
+
+Let D=ijk, S=ij+ik+jk, and d=4D-5S. Write the two positive summands as a=tH, b=(1-t)H. If their reduced exponents are p,q and the output exponent is r, then
+
+R <= ABC = H^(S/D) t^(1/p)(1-t)^(1/q).
+
+For fixed t in (0,1), this last product is nonincreasing in both reciprocal exponents. Its maximum across output positions is therefore at most the maximum when the two input exponents are j,k. (Swap t and 1-t if needed.) The derivative or weighted AM-GM gives its maximum at t=k/(j+k). Consequently
+
+    R^D <= H^S * k^(ik) * j^(ij) / (j+k)^(ik+ij).
+
+Suppose H <= K R^(5/4). Raising to 4D and applying the last inequality yields
+
+    H^d * (j+k)^(5i(j+k)) <= K^(4D) k^(5ik) j^(5ij).       (1)
+
+This is exact for every output position. In particular the maximum possible integer height can be bounded using integer comparisons, without floating point.
+
+## 3. New finite extension: K=22500
+
+**Result, relying on the earlier reported finite computation and cited signature classifications:** a primitive Beal counterexample necessarily satisfies H>22500 R^(5/4). This improves the 16384 bound in abc__Beale by 37.3%. It does not follow from ordinary abc that the constant 22500 is valid universally.
+
+Proof of completeness of the extension: K=22500<2^15 implies H<2^(1260/13)<2^97, hence k<=96. Thus the signed two-cube exclusion applies throughout this calculation. Generate every sorted reduced signature with k<=96, excluding the solved patterns above. Since 105S<=71D, d>0. Discard k*d>=60D using H>=2^k and H^d<K^(4D)<2^(60D).
+
+For each remaining signature, let N=K^(4D) k^(5ik) j^(5ij) and T=(j+k)^(5i(j+k)). If T*2^(kd)>N, no solution is possible. Otherwise take b to be the smallest integer >=k with T*2^(bd)>=N. Equation (1) implies H<=L=2^b.
+
+For K=16384 the earlier repository searched every rectangle of j- and k-powers up to the old ceiling L_old=2^ceil(56D/d), for each signature with k*d<56D. Set L_old=0 for signatures not previously searched. If L<=L_old there is nothing further to check. Otherwise enumerate all j- and k-powers u,v in [2^j,L] and [2^k,L], and test whether u+v or |u-v| is an i-power w in [2^i,L]. These are every possible additive position. Only discard triples with max(u,v,w)<=L_old (covered by the earlier search) or failure of a necessary power-residue test. Exact integer roots check every candidate. A hit is primitive iff gcd of the two enumerated bases is 1, because any prime dividing the two corresponding terms also divides the third.
+
+Run:
+
+    python3 verify_extension.py
+
+Observed output in the current session:
+
+    85 8369032 2 0
+
+Meaning: 85 additional exponent regions, 8,369,032 base pairs visited (including pairs in the old rectangle), 2 exact power equalities outside the old height regions, zero primitive equalities. The extension was executed using the Python source in this repository. Its dependencies are the previous project's signed exclusions and reported two-verifier result; the 5.68-billion-pair original census was not rerun in this session. The original code is [verify_bound.py](https://github.com/PrototypeVersions/abc__Beale/blob/main/verify_bound.py). No independent claim is made about the completeness of external high-quality triple catalogues.
+
+## 4. Next proof target
+
+A full proof must still produce either (a) an unconditional amplification of a hypothetical primitive Beal solution into infinitely many distinct ordinary abc exceptions with a single fixed positive quality gap, or (b) additional global arithmetic that eliminates all possible primitive solutions, perhaps by deriving an effective bound from the assumed abc inequality and obtaining a genuinely exhaustive certificate. An arbitrarily large but finite constant is insufficient for the currently executed search.
+
+See AMPLIFICATION.md for new structural lemmas and a more specific search direction. Do not describe either the 22500 bound or the finite-exception lemma as a proof of Beal.
+
+Source links: [abc_Beale default branch](https://github.com/PrototypeVersions/abc_Beale/blob/main/README.md), [abcBeale](https://github.com/PrototypeVersions/abcBeale/blob/main/README.md), [abc__Beale](https://github.com/PrototypeVersions/abc__Beale/blob/main/README.md).
