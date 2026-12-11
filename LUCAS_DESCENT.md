@@ -67,7 +67,7 @@ Consequently there are coprime positive integers S,T with s=ST and an epsilon in
 
 Here T contains all the full prime-power factors of s corresponding to primes other than n in U_n, and S contains the rest. The equality mU_n=s^n/9 fixes the magnitudes, and m,U_n have the same sign. The primitive-divisor theorem guarantees T>1; all its prime divisors satisfy q=+1 or -1 mod 6n. In particular T>=6n-1. These are integer identities, not just asymptotic estimates.
 
-For completeness, 3-adic divisibility gives v_3(m)=nh-2. Since A^2+3m^2=4t and gcd(A,t)=1, the root-level variables satisfy gcd(A,m)=1: any common odd prime divides t (or 3, which is impossible by t being a 3-adic unit); at 2 this assertion may fail if both are even, so only gcd(A,m) dividing 2 is asserted and needed. More precisely if both are even, their halves cannot have a common prime, because that prime would divide both gamma and its conjugate. No false assertion of odd parity is used.
+For completeness, 3-adic divisibility gives v_3(m)=nh-2. Since A^2+3m^2=4t and gcd(A,t)=1, the root-level variables satisfy gcd(A,m)|2: any common odd prime divides t (or 3, which is impossible by t being a 3-adic unit); the common factor 2 may occur when both are even. More precisely if both are even, their halves cannot have a common prime, because that prime would divide both gamma and its conjugate. No false assertion of odd parity is used.
 
 ## 4. A concrete remaining Diophantine problem
 
