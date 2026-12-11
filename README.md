@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Exponent-prime Lucas sieve
+
+[LUCAS_EXPONENT_PRIME.md](LUCAS_EXPONENT_PRIME.md) gives an exact residue sieve modulo n^2 for the two-cube descent, and three Wieferich-type necessary conditions: n|t implies 3^(n-1)=1 mod n^2, n|s implies t^(n-1)=1 mod n^2, and n|(u-v) implies 108^(n-1)=1 mod n^2. Two modular algorithms agreed on 77 primes 31<=n<=1000 with n=1 mod 6; in 44 cases the sieve forces n|s. These are already excluded exponents, so the calculation illustrates the method and is not a new solved range. [Verifier](verify_exponent_prime.js). The branch n|s remains open, as does the full implication. Only established external results are used.
+
 ## Lucas primitive-divisor continuation
 
 [LUCAS_DESCENT.md](LUCAS_DESCENT.md) applies the published Bilu–Hanrot–Voutier primitive-divisor theorem to the Eisenstein descent. For p=3, 3|w and prime n>30, the prior signed cancellation alternative is removed: even with opposite-sign inputs a prime q|u+v satisfies q=±1 mod 6n. Moreover the root-level Lucas term U_n is ±n^epsilon T^n, where epsilon is 0 or 1, T>1, and every prime factor of T is ±1 mod 6n. The companion root coordinate is ±S^n/(9 n^epsilon), with s=ST and gcd(S,T)=1. This supplies a more specific perfect-power equation to investigate, not a full exclusion; no unestablished result or new numerical search is used.
