@@ -72,7 +72,7 @@ Then epsilon=1 and v_n(m)=n v_n(S)-1>=n-1, while A is a unit (since gcd(s,t)=1 a
 
     U_n/n=(A/2)^(n-1) mod n^2.
 
-But U_n/n=+/-T^n is a sign modulo n^2. Its reduction modulo n is +1 by Fermat's little theorem, so the sign is +1. Since t=(A/2)^2 mod n^2, we get
+But U_n/n=+/-T^n is a sign modulo n^2. Its reduction modulo n is +1 by Fermat's little theorem, so its residue modulo n^2 is +1. This does not assert that the integer U_n/n itself is positive. Since t=(A/2)^2 mod n^2, we get
 
     n|s  =>  (A/2)^(n-1)=1 mod n^2
            => t^(n-1)=1 mod n^2.
