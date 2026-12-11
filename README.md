@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Eisenstein descent continuation
+
+[EISENSTEIN_DESCENT.md](EISENSTEIN_DESCENT.md) uses the published Kraus/Chen–Siksek modular restriction 3|w and elementary Eisenstein unique factorization to prove that a remaining two-cube solution u^3+v^3=w^n, n>10^9 prime, must have w^n>3^(2n^2-4n). The earlier auxiliary abc triple then forces K*_(1/4)>3^(7*10^17). This is a necessary lower bound on an optimal abc constant if this family has a counterexample, not a proof of nonexistence from ordinary abc. A recent Jaswal preprint claims the full two-cube exclusion; its proof has not been certified here and is not used. No new global numerical exclusion is claimed.
+
 ## Critical-curve continuation (attached manuscript)
 
 The supplied Overleaf note was reviewed. [CRITICAL_CURVES.md](CRITICAL_CURVES.md) proves a fixed-coefficient abc radical-defect estimate, a critical-signature rigidity theorem, finiteness for powerful coordinates outside a fixed prime set, and a genus-general ramification inequality. In particular the natural elliptic orbit on X^3+Y^3=kD^3 cannot produce infinitely many high-quality abc triples by this identity or infinitely many normalized third terms that are powers of exponent >=4, assuming ordinary abc. These results identify limitations of that construction, not a contradiction from the initial seed. No new numerical bound is claimed; the reported 24000 exclusion remains the current one, with its previous dependencies. The signed (3,5,7) preprint was located but not independently verified and that signature remains in the search.
