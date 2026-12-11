@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Higher cyclotomic descent
+
+[CYCLOTOMIC_DESCENT.md](CYCLOTOMIC_DESCENT.md) proves a norm-one extraction lemma using the relative class number, followed by a local-to-global ideal norm bound. For distinct odd primes p,n, a primitive signed equation u^p+v^p=w^n with p|w and n not dividing the relative class number of Q(zeta_p) must satisfy w^n>p^((p-1)n(n-2)). The argument also bounds input valuations in the unramified case. It recovers the earlier Eisenstein height bound at p=3 and extends it to higher repeated exponents, without assuming element unique factorization. No assertion that p|w for arbitrary p is made; pairwise distinct exponents and the full ordinary-abc implication remain unresolved. No new numerical search or unestablished result is used.
+
 ## Eisenstein descent continuation
 
 [EISENSTEIN_DESCENT.md](EISENSTEIN_DESCENT.md) uses the published Kraus/Chen–Siksek modular restriction 3|w and elementary Eisenstein unique factorization to prove that a remaining two-cube solution u^3+v^3=w^n, n>10^9 prime, must have w^n>3^(2n^2-4n). The earlier auxiliary abc triple then forces K*_(1/4)>3^(7*10^17). This is a necessary lower bound on an optimal abc constant if this family has a counterexample, not a proof of nonexistence from ordinary abc. A recent Jaswal preprint claims the full two-cube exclusion; its proof has not been certified here and is not used. No new global numerical exclusion is claimed.
