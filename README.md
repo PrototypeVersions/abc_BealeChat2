@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Cross-repository reassessment
+
+[CROSS_REPO_REVIEW.md](CROSS_REPO_REVIEW.md) rereads the five companion projects and combines the older cube/square descent with the newer CM no-isogeny restriction. For p>=47 in the CM-only branches p=7 or 17 mod 24, the signed third base cannot be a negative square; a positive square requires an odd fourth-power base and is impossible altogether when p=7 mod 24. This excludes a composite-exponent subfamily, not the prime-exponent case. The review recommends pausing open-ended proof attempts and independently auditing the strongest existing results. No unestablished external theorem is used; the large censuses were not rerun and the project-specific proofs still need independent verification.
+
 ## CM isogeny obstruction and strategic checkpoint
 
 [CM_ISOGENY_OBSTRUCTION.md](CM_ISOGENY_OBSTRUCTION.md) applies Lemos's published uniformity theorems to the two CM branches: a primitive Frey curve can have neither a rational cyclic isogeny nor residual image contained in a split Cartan normalizer. Both its 2- and 3-division polynomials must be irreducible over Q. In the respective CM branches, however, the relevant cubic or quartic has a root modulo every prime q>=5, q!=p, q<p^2/16. Qualitative Chebotarev ensures a prime with no root but does not supply a sufficiently small bound for these varying fields. This is a new global reduction, not a full exclusion. Ordinary abc does not close the gap. Further repetitions of finite sieves are unlikely to prove the full implication without a substantially new global mechanism. No unestablished results or new numerical search were used; independent audit remains necessary.
