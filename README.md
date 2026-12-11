@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Lucas trace and local limitation
+
+[LUCAS_TRACE_AND_LOCAL_LIMIT.md](LUCAS_TRACE_AND_LOCAL_LIMIT.md) applies the published primitive-divisor theorem at index 2n to prove a second prime r|u-v with r=±1 mod 6n, distinct from the index-n prime q|w. It also constructs, for every finite modulus, integer root-level variables satisfying the n|s branch's listed coprimality and prime-support restrictions and the Lucas equation modulo that modulus, and gives an exact n-adic solution. This demonstrates the limitation of refining the exponent-prime residue sieve alone, not of global modular methods. No new signature exclusion is claimed; a pivot to distinct-exponent signatures is warranted.
+
 ## Exponent-prime Lucas sieve
 
 [LUCAS_EXPONENT_PRIME.md](LUCAS_EXPONENT_PRIME.md) gives an exact residue sieve modulo n^2 for the two-cube descent, and three Wieferich-type necessary conditions: n|t implies 3^(n-1)=1 mod n^2, n|s implies t^(n-1)=1 mod n^2, and n|(u-v) implies 108^(n-1)=1 mod n^2. Two modular algorithms agreed on 77 primes 31<=n<=1000 with n=1 mod 6; in 44 cases the sieve forces n|s. These are already excluded exponents, so the calculation illustrates the method and is not a new solved range. [Verifier](verify_exponent_prime.js). The branch n|s remains open, as does the full implication. Only established external results are used.
