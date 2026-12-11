@@ -17,7 +17,7 @@ with u,v signed integers and w positive. If p|w and n does not divide h^-, put h
     t >= p^((p-1)(nh-1)-1) / 2^(p-1),
     w^n > p^((p-1)n(n-2)).
 
-The theorem generalizes the earlier p=3 bound to arbitrary odd repeated prime exponents, in the stated ramified and relative-class-number case. Unlike an argument requiring element unique factorization, it works even if the class number of K is nontrivial. The weaker hypothesis n does not divide h_K is also sufficient, but is not necessary for this proof.
+The theorem generalizes the earlier p=3 bound to arbitrary odd repeated prime exponents, in the stated ramified and relative-class-number case. Unlike an argument requiring element unique factorization, it works even if the class number of K is nontrivial. The stronger hypothesis n does not divide h_K is also sufficient, but is not necessary for this proof.
 
 ## 2. A norm-one extraction lemma
 
