@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Latest continuation
+
+The subsequent [exact-height search and rational-map analysis](RATIONAL_MAPS.md) improves the numerical exclusion from 22500 to **24000** (118 additional regions, 464,434,564 visited pairs, zero primitive equalities). It also proves a ramification inequality obstructing formal rational-function lifts between hyperbolic signatures. See [verify_exact_extension.py](verify_exact_extension.py) for reproduction. The 22500 argument below is retained as the earlier step. Ordinary abc alone still does not yield a complete proof here.
+
 ## Inputs and status
 
 - [abc_Beale](https://github.com/PrototypeVersions/abc_Beale/blob/main/README.md) (README blob SHA 9f1d5d626ea9ec3c7d740f2b5f210c108ffc98bc): finite searches, prime support exclusions and exact local counts.
