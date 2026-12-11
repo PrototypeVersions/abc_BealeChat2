@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## CM isogeny obstruction and strategic checkpoint
+
+[CM_ISOGENY_OBSTRUCTION.md](CM_ISOGENY_OBSTRUCTION.md) applies Lemos's published uniformity theorems to the two CM branches: a primitive Frey curve can have neither a rational cyclic isogeny nor residual image contained in a split Cartan normalizer. Both its 2- and 3-division polynomials must be irreducible over Q. In the respective CM branches, however, the relevant cubic or quartic has a root modulo every prime q>=5, q!=p, q<p^2/16. Qualitative Chebotarev ensures a prime with no root but does not supply a sufficiently small bound for these varying fields. This is a new global reduction, not a full exclusion. Ordinary abc does not close the gap. Further repetitions of finite sieves are unlikely to prove the full implication without a substantially new global mechanism. No unestablished results or new numerical search were used; independent audit remains necessary.
+
 ## Two CM-only distinct-exponent branches
 
 [DISTINCT_EXPONENT_CM.md](DISTINCT_EXPONENT_CM.md) combines the published FNS local symplectic criteria with the prior exact trace sieve. For p>=47 with p=7 or 17 mod 24, every hypothetical primitive (3,4,p) solution must be p-congruent to the respective CM model 288a1 or 27a1, eliminating all three non-CM candidates in those classes. Every prime q|c then satisfies q=±1 mod 4p or 6p respectively, with quadratic-in-p lower bounds at split primes. Further exact counts force 595|v or 57720|u respectively, and 11|uv in both classes. [Verifier](verify_cm_trace.js). The two infinite classes are narrowed, not excluded; no unestablished theorem or new full signature exclusion is claimed.
