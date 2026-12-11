@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Lucas primitive-divisor continuation
+
+[LUCAS_DESCENT.md](LUCAS_DESCENT.md) applies the published Bilu–Hanrot–Voutier primitive-divisor theorem to the Eisenstein descent. For p=3, 3|w and prime n>30, the prior signed cancellation alternative is removed: even with opposite-sign inputs a prime q|u+v satisfies q=±1 mod 6n. Moreover the root-level Lucas term U_n is ±n^epsilon T^n, where epsilon is 0 or 1, T>1, and every prime factor of T is ±1 mod 6n. The companion root coordinate is ±S^n/(9 n^epsilon), with s=ST and gcd(S,T)=1. This supplies a more specific perfect-power equation to investigate, not a full exclusion; no unestablished result or new numerical search is used.
+
 ## Cyclotomic prime-support continuation
 
 [CYCLOTOMIC_PRIME_SUPPORT.md](CYCLOTOMIC_PRIME_SUPPORT.md) factors the norm-one root difference into two integral ideals. Under the ramified repeated-odd-prime hypotheses of the preceding descent, either an eligible prime q|u+v satisfies a residue-degree-dependent congruence modulo n, or the signed inputs must exhibit strong cancellation quantified in (1) of that file. The second alternative is impossible for two positive inputs. In particular for p=3 and positive inputs, q|w with q=±1 mod 6n, so q>=6n-1, and the previous height lower bound strengthens to w^n>(6n-1)^n 3^(2n^2-4n). The signed cancellation branch and the ordinary-abc implication remain unresolved. This proof uses no new computational census or unestablished external classification.
