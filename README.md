@@ -4,6 +4,8 @@ Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary a
 
 ## Latest continuation
 
+The [prime-divisor argument](PRIME_DIVISORS.md) rules out every even base and every multiple of 43 in a primitive equation $u^3+v^4=\pm w^n$, at all exponents $n\ge3$. It also excludes six other odd primes. If $3\mid w$, the exponent must be a power of 13 and $w$ has a prime divisor at least 587 to odd multiplicity. The proof uses unconditional modular results and [exact finite-field point counts](verify_prime_divisors.py).
+
 The subsequent [exact-height search and rational-map analysis](RATIONAL_MAPS.md) improves the numerical exclusion from 22500 to **24000** (118 additional regions, 464,434,564 visited pairs, zero primitive equalities). It also proves a ramification inequality obstructing formal rational-function lifts between hyperbolic signatures. See [verify_exact_extension.py](verify_exact_extension.py) for reproduction. The 22500 argument below is retained as the earlier step. Ordinary abc alone still does not yield a complete proof here.
 
 ## Inputs and status
