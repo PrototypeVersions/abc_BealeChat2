@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Critical-curve continuation (attached manuscript)
+
+The supplied Overleaf note was reviewed. [CRITICAL_CURVES.md](CRITICAL_CURVES.md) proves a fixed-coefficient abc radical-defect estimate, a critical-signature rigidity theorem, finiteness for powerful coordinates outside a fixed prime set, and a genus-general ramification inequality. In particular the natural elliptic orbit on X^3+Y^3=kD^3 cannot produce infinitely many high-quality abc triples by this identity or infinitely many normalized third terms that are powers of exponent >=4, assuming ordinary abc. These results identify limitations of that construction, not a contradiction from the initial seed. No new numerical bound is claimed; the reported 24000 exclusion remains the current one, with its previous dependencies. The signed (3,5,7) preprint was located but not independently verified and that signature remains in the search.
+
 ## Latest continuation
 
 The [prime-divisor argument](PRIME_DIVISORS.md) rules out every even base and every multiple of 43 in a primitive equation $u^3+v^4=\pm w^n$, at all exponents $n\ge3$. It also excludes six other odd primes. If $3\mid w$, the exponent must be a power of 13 and $w$ has a prime divisor at least 587 to odd multiplicity. The proof uses unconditional modular results and [exact finite-field point counts](verify_prime_divisors.py).
