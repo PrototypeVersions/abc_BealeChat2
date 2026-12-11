@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Two CM-only distinct-exponent branches
+
+[DISTINCT_EXPONENT_CM.md](DISTINCT_EXPONENT_CM.md) combines the published FNS local symplectic criteria with the prior exact trace sieve. For p>=47 with p=7 or 17 mod 24, every hypothetical primitive (3,4,p) solution must be p-congruent to the respective CM model 288a1 or 27a1, eliminating all three non-CM candidates in those classes. Every prime q|c then satisfies q=±1 mod 4p or 6p respectively, with quadratic-in-p lower bounds at split primes. Further exact counts force 595|v or 57720|u respectively, and 11|uv in both classes. [Verifier](verify_cm_trace.js). The two infinite classes are narrowed, not excluded; no unestablished theorem or new full signature exclusion is claimed.
+
 ## Distinct-exponent modular trace reduction
 
 [DISTINCT_EXPONENT_TRACE.md](DISTINCT_EXPONENT_TRACE.md) uses published FNS modular results and exact point counts at seven auxiliary primes to reduce every primitive (3,4,p) solution for p>=47 to 13 reference curve/twist pairs, and to three pairs when p=1 mod 12. It then explicitly constructs nonprimitive integer families realizing all three remaining pairs at every prime >=5 simultaneously. The p-th-power condition at an individual good prime is invariant in attainability under weighted rescaling (gcd(12,p)=1), so it cannot strengthen this particular trace sieve. The bad-prime primitive conditions and global modular-curve arguments remain open. [Verifier](verify_distinct_trace.js). No new full signature exclusion or unestablished theorem is claimed.
