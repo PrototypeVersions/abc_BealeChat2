@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Distinct-exponent modular trace reduction
+
+[DISTINCT_EXPONENT_TRACE.md](DISTINCT_EXPONENT_TRACE.md) uses published FNS modular results and exact point counts at seven auxiliary primes to reduce every primitive (3,4,p) solution for p>=47 to 13 reference curve/twist pairs, and to three pairs when p=1 mod 12. It then explicitly constructs nonprimitive integer families realizing all three remaining pairs at every prime >=5 simultaneously. The p-th-power condition at an individual good prime is invariant in attainability under weighted rescaling (gcd(12,p)=1), so it cannot strengthen this particular trace sieve. The bad-prime primitive conditions and global modular-curve arguments remain open. [Verifier](verify_distinct_trace.js). No new full signature exclusion or unestablished theorem is claimed.
+
 ## Lucas trace and local limitation
 
 [LUCAS_TRACE_AND_LOCAL_LIMIT.md](LUCAS_TRACE_AND_LOCAL_LIMIT.md) applies the published primitive-divisor theorem at index 2n to prove a second prime r|u-v with r=±1 mod 6n, distinct from the index-n prime q|w. It also constructs, for every finite modulus, integer root-level variables satisfying the n|s branch's listed coprimality and prime-support restrictions and the Lucas equation modulo that modulus, and gives an exact n-adic solution. This demonstrates the limitation of refining the exponent-prime residue sieve alone, not of global modular methods. No new signature exclusion is claimed; a pivot to distinct-exponent signatures is warranted.
