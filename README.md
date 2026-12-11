@@ -2,6 +2,10 @@
 
 Research for Blake A. Myers, 10 December 2026. **No complete proof of ordinary abc => Beal has been obtained.** Only this repository is modified. The existing projects were read-only.
 
+## Cyclotomic prime-support continuation
+
+[CYCLOTOMIC_PRIME_SUPPORT.md](CYCLOTOMIC_PRIME_SUPPORT.md) factors the norm-one root difference into two integral ideals. Under the ramified repeated-odd-prime hypotheses of the preceding descent, either an eligible prime q|u+v satisfies a residue-degree-dependent congruence modulo n, or the signed inputs must exhibit strong cancellation quantified in (1) of that file. The second alternative is impossible for two positive inputs. In particular for p=3 and positive inputs, q|w with q=±1 mod 6n, so q>=6n-1, and the previous height lower bound strengthens to w^n>(6n-1)^n 3^(2n^2-4n). The signed cancellation branch and the ordinary-abc implication remain unresolved. This proof uses no new computational census or unestablished external classification.
+
 ## Higher cyclotomic descent
 
 [CYCLOTOMIC_DESCENT.md](CYCLOTOMIC_DESCENT.md) proves a norm-one extraction lemma using the relative class number, followed by a local-to-global ideal norm bound. For distinct odd primes p,n, a primitive signed equation u^p+v^p=w^n with p|w and n not dividing the relative class number of Q(zeta_p) must satisfy w^n>p^((p-1)n(n-2)). The argument also bounds input valuations in the unramified case. It recovers the earlier Eisenstein height bound at p=3 and extends it to higher repeated exponents, without assuming element unique factorization. No assertion that p|w for arbitrary p is made; pairwise distinct exponents and the full ordinary-abc implication remain unresolved. No new numerical search or unestablished result is used.
